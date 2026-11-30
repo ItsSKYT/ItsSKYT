@@ -2,18 +2,11 @@
 
 <a href="https://skyt.dev"><img src="assets/header.svg" width="100%" alt="SKYT · Junior Full Stack Developer" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=16&duration=2500&pause=1200&color=94B2FF&center=true&vCenter=true&width=600&lines=%24+whoami;SKYT%2C+ale+tak+naprawd%C4%99+Sebastian;%24+cat+now.txt;Rozwijam+anime.surf+%F0%9F%8C%8A;%24+git+commit+-m+%22nowa+funkcja%22" alt="Typing SVG" />
+<p><img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=16&duration=2500&pause=1200&color=94B2FF&center=true&vCenter=true&width=600&lines=%24+whoami;SKYT%2C+ale+tak+naprawd%C4%99+Sebastian;%24+cat+now.txt;Rozwijam+anime.surf+%F0%9F%8C%8A;%24+git+commit+-m+%22nowa+funkcja%22" alt="Typing SVG" /></p>
 
-<sub>
-<a href="#01-o-mnie">01 O mnie</a> ·
-<a href="#02-co-robię">02 Co robię</a> ·
-<a href="#03-projekty">03 Projekty</a> ·
-<a href="#04-umiejętności">04 Umiejętności</a> ·
-<a href="#05-doświadczenie">05 Doświadczenie</a> ·
-<a href="#08-aktywność">08 Aktywność</a>
-</sub>
+<p><sub><a href="#01-o-mnie">01 O mnie</a> · <a href="#02-co-robię">02 Co robię</a> · <a href="#03-projekty">03 Projekty</a> · <a href="#04-umiejętności">04 Umiejętności</a> · <a href="#05-doświadczenie">05 Doświadczenie</a> · <a href="#08-aktywność">08 Aktywność</a></sub></p>
 
-<br/><br/>
+<br/>
 
 <a href="https://skyt.dev"><img src="https://img.shields.io/badge/skyt.dev_↗-07080C?style=for-the-badge&logo=googlechrome&logoColor=94B2FF" /></a>
 <a href="https://anime.surf"><img src="https://img.shields.io/badge/anime.surf_↗-07080C?style=for-the-badge&logo=firefoxbrowser&logoColor=94B2FF" /></a>

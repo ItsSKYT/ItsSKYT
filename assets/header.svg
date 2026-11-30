@@ -20,8 +20,8 @@
 .pulse{animation:pl 2s ease-in-out infinite}
 @keyframes pl{50%{opacity:.4}}
 </style>
-<radialGradient id="g1"><stop offset="0" stop-color="#1D1A47"/><stop offset="1" stop-color="#07080C" stop-opacity="0"/></radialGradient>
-<radialGradient id="g2"><stop offset="0" stop-color="#0F2234"/><stop offset="1" stop-color="#07080C" stop-opacity="0"/></radialGradient>
+<radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="300" cy="520" r="560"><stop offset="0" stop-color="#1D1A47"/><stop offset="1" stop-color="#07080C" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" gradientUnits="userSpaceOnUse" cx="1150" cy="0" r="420"><stop offset="0" stop-color="#0F2234"/><stop offset="1" stop-color="#07080C" stop-opacity="0"/></radialGradient>
 <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#9AA2B8" fill-opacity=".22"/></pattern>
 <radialGradient id="mg" cx="60%" cy="40%" r="75%"><stop offset=".3" stop-color="#fff"/><stop offset=".85" stop-color="#fff" stop-opacity="0"/></radialGradient>
 <mask id="mk"><rect width="1400" height="500" fill="url(#mg)"/></mask>
@@ -30,8 +30,8 @@
 </defs>
 <g clip-path="url(#c)">
 <rect width="1400" height="500" fill="#07080C"/>
-<ellipse cx="300" cy="520" rx="560" ry="340" fill="url(#g1)"/>
-<ellipse cx="1150" cy="0" rx="415" ry="280" fill="url(#g2)" opacity=".6"/>
+<rect width="1400" height="500" fill="url(#g1)"/>
+<rect width="1400" height="500" fill="url(#g2)" opacity=".6"/>
 <rect width="1400" height="500" fill="url(#dots)" mask="url(#mk)"/>
 <rect width="1400" height="500" filter="url(#n)" opacity=".045"/>
 
