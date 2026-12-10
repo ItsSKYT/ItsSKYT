@@ -1,121 +1,52 @@
-<div align="center">
-
-<a href="https://skyt.dev"><img src="assets/header.svg" width="100%" alt="SKYT · Junior Full Stack Developer" /></a>
-
-<p><img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=16&duration=2500&pause=1200&color=94B2FF&center=true&vCenter=true&width=600&lines=%24+whoami;SKYT%2C+ale+tak+naprawd%C4%99+Sebastian;%24+cat+now.txt;Rozwijam+anime.surf+%F0%9F%8C%8A;%24+git+commit+-m+%22nowa+funkcja%22" alt="Typing SVG" /></p>
-
-<p><sub><a href="#01-o-mnie">01 O mnie</a> · <a href="#02-co-robię">02 Co robię</a> · <a href="#03-projekty">03 Projekty</a> · <a href="#04-umiejętności">04 Umiejętności</a> · <a href="#05-doświadczenie">05 Doświadczenie</a> · <a href="#08-aktywność">08 Aktywność</a></sub></p>
-
-<br/>
-
-<a href="https://skyt.dev"><img src="https://img.shields.io/badge/skyt.dev_↗-07080C?style=for-the-badge&logo=googlechrome&logoColor=94B2FF" /></a>
-<a href="https://anime.surf"><img src="https://img.shields.io/badge/anime.surf_↗-07080C?style=for-the-badge&logo=firefoxbrowser&logoColor=94B2FF" /></a>
-<a href="mailto:hello@skyt.dev"><img src="https://img.shields.io/badge/hello@skyt.dev-07080C?style=for-the-badge&logo=maildotru&logoColor=94B2FF" /></a>
-<a href="https://discord.com/users/490026522560823296"><img src="https://img.shields.io/badge/Discord-07080C?style=for-the-badge&logo=discord&logoColor=94B2FF" /></a>
-<a href="https://tiktok.com/@ItsSKYT"><img src="https://img.shields.io/badge/TikTok-07080C?style=for-the-badge&logo=tiktok&logoColor=94B2FF" /></a>
-<a href="https://open.spotify.com/user/puede.santiago"><img src="https://img.shields.io/badge/Spotify-07080C?style=for-the-badge&logo=spotify&logoColor=94B2FF" /></a>
-
-</div>
-
-<br/>
-
-### `01` O mnie
-
-Jestem **SKYT**, ale tak naprawdę **Sebastian** 👋 &nbsp;Junior Full Stack Developer z Polski.
-
-Tworzę strony, aplikacje, API i backendy. Wciąż się uczę, ale myślę, że wychodzi mi to nienajgorzej. Ogarniam całość: frontend, API, bazę danych i wdrożenie na produkcję. Na co dzień głównie **React / Next.js** i **Node.js**, do tego bazy danych, proxy i serwery.
-
-```ts
-// skyt.ts
-const skyt = {
-  name: "Sebastian",
-  alias: "SKYT",
-  role: "Junior Full Stack Developer",
-  location: "Polska 🇵🇱",
-  daily: ["React", "Next.js", "Node.js"],
-  building: "https://anime.surf",
-  available: true, // szukam ciekawych projektów
-  offline: ["gry", "anime", "spacery z owczarkiem 🐕"],
-  contact: { mail: "hello@skyt.dev", web: "https://skyt.dev" },
-} as const;
-```
+<p align="center">
+  <a href="https://skyt.dev"><img src="assets/baner.webp" width="100%" alt="SKYT: Junior Full Stack Developer" /></a>
+</p>
 
 <div align="center">
 
-| `10` | `10+` | `500+` | `1000+` |
-|:---:|:---:|:---:|:---:|
-| <sub>działających projektów</sub> | <sub>ukończonych projektów</sub> | <sub>godzin nauki</sub> | <sub>godzin kodowania</sub> |
+<a href="https://skyt.dev"><img alt="skyt.dev" src="https://img.shields.io/badge/skyt.dev-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="mailto:hello@skyt.dev"><img alt="Mail" src="https://img.shields.io/badge/Mail-0A0A0A?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+<a href="https://discord.com/users/490026522560823296"><img alt="Discord" src="https://img.shields.io/badge/Discord-0A0A0A?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://tiktok.com/@ItsSKYT"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-0A0A0A?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+<a href="https://open.spotify.com/user/puede.santiago"><img alt="Spotify" src="https://img.shields.io/badge/Spotify-0A0A0A?style=for-the-badge&logo=spotify&logoColor=white" /></a>
 
 </div>
 
-### `02` Co robię
+Cześć, jestem **SKYT**, a naprawdę **Sebastian** 👋 Robię strony i aplikacje: od wyglądu, przez API i bazę danych, po wdrożenie. Na co dzień **React / Next.js** i **Node.js**, programy na komputer piszę w **Rust**. Poza kodem gry, anime i spacery z owczarkiem niemieckim.
 
-| | | |
-|:---:|---|---|
-| `01` | **Strony internetowe** | React · Next.js · Tailwind CSS |
-| `02` | **Aplikacje webowe** | TypeScript · Redux · Framer Motion |
-| `03` | **API i backend** | Node.js · Express · GraphQL · tRPC |
-| `04` | **Bazy danych i wdrożenie** | PostgreSQL · Prisma · Caddy · Cloudflare |
+Szukam ciekawych projektów, więc śmiało pisz. Zwykle odpisuję w ciągu dnia.
 
-### `03` Projekty
+## Projekty
 
-**[anime.surf ↗](https://anime.surf)** &nbsp;<sub>`03.2025 → teraz` · Owner & Maintainer · 🔵 w rozwoju</sub><br/>
-Platforma do oglądania anime z masą funkcji. Wcześniej **AniWorld.pl**, a pierwsza wersja powstała w **3 dni**.<br/>
-<sub>`Next.js` `Tailwind CSS` `Node.js` `Express` `Axios` `Prisma` `MariaDB` `Caddy` `Cloudflare`</sub>
+<p align="center">
+  <a href="https://anime.surf"><img src="assets/anime-surf-baner.webp" width="98.5%" alt="anime.surf: anime z polskimi napisami" /></a>
+  <a href="https://github.com/ItsSKYT/xDrives"><img src="assets/xdrives.webp" width="49%" alt="xDrives: zdalne dyski jak lokalne" /></a>
+  <a href="https://github.com/ItsSKYT/rustify"><img src="assets/rustify.webp" width="49%" alt="Rustify: lekki klient Spotify" /></a>
+</p>
 
-**MoreRP** &nbsp;<sub>`2024` · Founder & Developer · ⚪ zakończony</sub><br/>
-Serwer RP na FiveM z whitelistą, zbudowany od zera: konfiguracja, skrypty, gracze. Był całkiem popularny, ale skończył się przez spory w zarządzie.<br/>
-<sub>`FiveM` `Lua`</sub>
+- **[anime.surf](https://anime.surf)**: platforma z anime, od marca 2025. Wcześniej AniWorld.pl, a pierwsza wersja powstała w 3 dni.
+- **[xDrives](https://github.com/ItsSKYT/xDrives)**: serwery i chmury jako zwykłe dyski. Bez reklam i śledzenia. [Pobierz](https://skyt.dev/projekty/xdrives)
+- **[Rustify](https://github.com/ItsSKYT/rustify)**: Spotify za ułamek pamięci. [Pobierz](https://skyt.dev/projekty/rustify)
 
-### `04` Umiejętności
+## Czego używam
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,html,css,vue,vite&theme=dark&perline=10" /><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,graphql,python,cpp,cs,java,php,lua,bash&theme=dark&perline=10" /><br/>
+<img src="https://skillicons.dev/icons?i=rust,nodejs,express,graphql,python,cpp,cs,java,php,lua,bash&theme=dark&perline=11" /><br/>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,cloudflare,linux,windows,figma,ps&theme=dark&perline=10" />
-
-<sub>`Framer Motion` `shadcn/ui` `tRPC` `Axios` `MariaDB` `Caddy` `Windows Server` `Mantine` `Radix UI` `React Native` `esbuild` `FFmpeg` `After Effects` `Premiere Pro`</sub>
 
 </div>
 
-### `05` Doświadczenie
-
-```
-03.2025 → teraz   Owner & Maintainer    @anime.surf  (wcześniej AniWorld.pl)
-2024              Founder & Developer   @MoreRP
-ciężko powiedzieć Developer             różne projekty, od stron po serwery FiveM
-```
-
-### `06` Obecnie
-
-Rozwijam **anime.surf** i regularnie dokładam nowe funkcje. Szukam ciekawych projektów i współpracy, więc śmiało pisz na [maila](mailto:hello@skyt.dev) albo [Discorda](https://discord.com/users/490026522560823296). Zwykle odpisuję w ciągu dnia.
-
-### `07` Poza kodem
-
-🎮 gry &nbsp;·&nbsp; 🍥 anime &nbsp;·&nbsp; 🐕 spacery z owczarkiem niemieckim
-
-<details>
-<summary><b>🎵 Czego słucham przy kodowaniu?</b></summary>
-<br/>
-Zajrzyj na mój <a href="https://open.spotify.com/user/puede.santiago">profil Spotify ↗</a>
-</details>
-
-<details>
-<summary><b>🤫 Ciekawostka</b></summary>
-<br/>
-Pierwsza wersja anime.surf (wtedy jeszcze AniWorld.pl) powstała w <b>3 dni</b>. Stronę skyt.dev zrobiłem w Next.js… z nudów.
-</details>
-
-### `08` Aktywność
+## Aktywność
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ItsSKYT&background=07080C&border=1A1D26&stroke=1A1D26&ring=94B2FF&fire=94B2FF&currStreakNum=EEF0F6&sideNums=EEF0F6&currStreakLabel=94B2FF&sideLabels=9AA2B8&dates=9AA2B8&hide_border=false" />
+<img src="https://streak-stats.demolab.com?user=ItsSKYT&background=0A0A0A&border=1A1D26&stroke=1A1D26&ring=818CF8&fire=818CF8&currStreakNum=EEF0F6&sideNums=EEF0F6&currStreakLabel=818CF8&sideLabels=9AA2B8&dates=9AA2B8&hide_border=false" />
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/94B2FF/ItsSKYT" width="100%" />
+<img src="https://ghchart.rshah.org/818CF8/ItsSKYT" width="100%" />
 
 <br/><br/>
 
@@ -124,14 +55,8 @@ Pierwsza wersja anime.surf (wtedy jeszcze AniWorld.pl) powstała w <b>3 dni</b>.
   <img src="https://raw.githubusercontent.com/ItsSKYT/ItsSKYT/output/snake.svg" alt="snake" />
 </picture>
 
-</div>
+<br/><br/>
 
-<br/>
-
-<div align="center">
-
-<a href="https://paypal.me/SebastianMazgaj"><img src="https://img.shields.io/badge/Wesprzyj_mnie_↗-07080C?style=for-the-badge&logo=paypal&logoColor=94B2FF" /></a>
-
-<sub>© 2026 SKYT · więcej na <a href="https://skyt.dev"><b>skyt.dev ↗</b></a> · <a href="#">do góry ↑</a></sub>
+<a href="https://paypal.me/SebastianMazgaj"><img alt="Wesprzyj mnie" src="https://img.shields.io/badge/Wesprzyj_mnie-4F46E5?style=for-the-badge&logo=paypal&logoColor=white" /></a>
 
 </div>
