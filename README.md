@@ -21,12 +21,14 @@ Szukam ciekawych projektów, więc śmiało pisz. Zwykle odpisuję w ciągu dnia
 <p align="center">
   <a href="https://anime.surf"><img src="assets/anime-surf-baner.webp" width="98.5%" alt="anime.surf: anime z polskimi napisami" /></a>
   <a href="https://github.com/ItsSKYT/xDrives"><img src="assets/xdrives.webp" width="49%" alt="xDrives: zdalne dyski jak lokalne" /></a>
-  <a href="https://github.com/ItsSKYT/rustify"><img src="assets/rustify.webp" width="49%" alt="Rustify: lekki klient Spotify" /></a>
+  <a href="https://github.com/ItsSKYT/Oxytone"><img src="assets/oxytone.webp" width="49%" alt="Oxytone: lekki klient Spotify" /></a>
+  <a href="https://github.com/ItsSKYT/Riffle"><img src="assets/riffle.webp" width="98.5%" alt="Riffle: lekki klient Apple Music" /></a>
 </p>
 
 - **[anime.surf](https://anime.surf)**: platforma z anime, od marca 2025. Wcześniej AniWorld.pl, a pierwsza wersja powstała w 3 dni.
 - **[xDrives](https://github.com/ItsSKYT/xDrives)**: serwery i chmury jako zwykłe dyski. Bez reklam i śledzenia. [Pobierz](https://skyt.dev/projekty/xdrives)
-- **[Rustify](https://github.com/ItsSKYT/rustify)**: Spotify za ułamek pamięci. [Pobierz](https://skyt.dev/projekty/rustify)
+- **[Oxytone](https://github.com/ItsSKYT/Oxytone)**: Spotify za ułamek pamięci. Wcześniej Rustify. [Pobierz](https://skyt.dev/projekty/oxytone)
+- **[Riffle](https://github.com/ItsSKYT/Riffle)**: lekki, czarno-biały klient Apple Music na Windows. [Więcej](https://skyt.dev/projekty/riffle)
 
 ## Czego używam
 
